@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a61f7357f3728f479f1b01378f0e18b, type: 3}
+  m_Name: Boss2
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: Boss2
+  enemyPrefab: {fileID: 4119641139360091424, guid: 22aac976ed8b829468b1a2927a8240c5, type: 3}
+  maxHP: 140
+  damage: 7
+  speed: 3
+  coinDrop: 250
